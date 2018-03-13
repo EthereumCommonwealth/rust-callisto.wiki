@@ -1,7 +1,5 @@
 Welcome to the rust-callisto wiki!
 
-Welcome to the rust-callisto wiki!
-
 ## Rust-Callisto
 This is wiki page of rust-callisto, Callisto Network version of [parity](https://github.com/paritytech/parity). It is capable of running a full Callisto Network node and interacting with Callisto Network Blockchain.
 
