@@ -13,7 +13,7 @@ Clone the Rust-Callisto
 `git clone -b CLO/1.0 https://github.com/EthereumCommonwealth/rust-callisto.git`
 
 
-Build Parity
+Build Rust-Callisto
 
 `cd rust-callisto`
 
@@ -26,11 +26,11 @@ Copy binary file to local bin file
 `cp target/release/* /usr/local/bin/`
 
 
-## Running Parity
+## Running Rust-Callisto
 
 you can run `Parity` with 
 
-`parity`
+`parity --chain galilei`
 
 ## Community and Support
 
