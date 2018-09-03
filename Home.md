@@ -23,7 +23,7 @@ Compiled file will be in `target/release/`
 
 Copy binary file to local bin file
 
-`cp target/release/* /usr/local/bin/`
+`cp target/release/parity /usr/local/bin/`
 
 
 ## Running Rust-Callisto
